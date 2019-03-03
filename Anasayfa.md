@@ -1,0 +1,1 @@
+Projeye ait bilgiler ve veri havuzumuz burada yer alıyor. Sağ taraftaki panelden Araç ve Paket Ölçüleri'ne ulaşabilirsiniz.
