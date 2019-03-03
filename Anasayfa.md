@@ -1,1 +1,1 @@
-Projeye ait bilgiler ve veri havuzumuz burada yer alıyor. Sağ taraftaki panelden Araç ve Paket Ölçüleri'ne ulaşabilirsiniz.
+Projeye ait bilgiler ve veri havuzumuz burada yer alıyor. Sağ taraftaki panelden[Araç ve Paket Ölçüleri](https://github.com/hbsrnr/asaly/wiki/Ara%C3%A7-ve-Paket-%C3%96l%C3%A7%C3%BCleri)'ne ulaşabilirsiniz.
