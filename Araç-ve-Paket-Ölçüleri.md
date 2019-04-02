@@ -17,5 +17,6 @@ Battaniye|`?`|`?`|`?`|`?`
 İlaç malzemeleri|`?`|`?`|`?`|`?`
 Su|`?`|`?`|`?`|`?`
 Yiyecek|`?`|`?`|`?`|`?`
+Kıyafet|`?`|`?`|`?`|`?`
 
 > " `?` " olan yerler, henüz karar verilmemiş olan değerlerdir.
